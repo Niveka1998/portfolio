@@ -1,0 +1,133 @@
+.section {
+  background: var(--navy-950);
+  position: relative;
+}
+
+.section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--navy-600), transparent);
+}
+
+.section::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--navy-600), transparent);
+}
+
+.tabs {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--navy-600);
+  padding-bottom: 0;
+}
+
+.tab {
+  background: none;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--gray-500);
+  padding: 0.6rem 1.25rem;
+  border-radius: var(--radius-md) var(--radius-md) 0 0;
+  border-bottom: 2px solid transparent;
+  transition: color var(--transition), border-color var(--transition), background var(--transition);
+  margin-bottom: -1px;
+}
+
+.tab:hover { color: var(--gray-100); }
+
+.activeTab {
+  color: var(--blue-500) !important;
+  border-bottom-color: var(--blue-500);
+  background: rgba(77,159,255,0.06);
+}
+
+.skillList {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem 3rem;
+  margin-bottom: 3rem;
+}
+
+.skillRow { display: flex; flex-direction: column; gap: 0.5rem; }
+
+.skillTop {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.skillIcon { font-size: 1.1rem; }
+
+.skillName {
+  flex: 1;
+  font-size: 0.9rem;
+  color: var(--gray-100);
+  font-weight: 500;
+}
+
+.skillLevel {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--blue-500);
+}
+
+.barTrack {
+  height: 4px;
+  background: var(--navy-700);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.barFill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--blue-500), var(--blue-300));
+  border-radius: 2px;
+}
+
+.pillSection { margin-top: 1rem; }
+
+.pillLabel {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--gray-500);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.75rem;
+}
+
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.pill {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--gray-300);
+  background: var(--navy-800);
+  border: 1px solid var(--navy-600);
+  border-radius: var(--radius-sm);
+  padding: 0.3rem 0.75rem;
+  transition: border-color var(--transition), color var(--transition);
+}
+
+.pill:hover {
+  border-color: var(--blue-500);
+  color: var(--blue-400);
+}
+
+@media (max-width: 640px) {
+  .skillList { grid-template-columns: 1fr; }
+}

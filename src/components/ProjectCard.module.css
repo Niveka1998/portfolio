@@ -1,0 +1,110 @@
+.card {
+  position: relative;
+  background: var(--navy-800);
+  border: 1px solid var(--navy-600);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  transition: border-color var(--transition), background var(--transition);
+  cursor: default;
+}
+
+.card:hover {
+  border-color: var(--blue-500);
+  background: var(--navy-700);
+}
+
+.featured {
+  border-color: rgba(77,159,255,0.35);
+}
+
+.featured:hover {
+  border-color: var(--blue-500);
+}
+
+.featuredBadge {
+  position: absolute;
+  top: -1px;
+  right: 1.25rem;
+  background: var(--blue-500);
+  color: var(--white);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.folderIcon {
+  color: var(--blue-500);
+}
+
+.cardLinks {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.cardLinks a {
+  color: var(--gray-500);
+  transition: color var(--transition);
+}
+
+.cardLinks a:hover {
+  color: var(--blue-400);
+}
+
+.cardBody { flex: 1; }
+
+.cardTitle {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 0.6rem;
+  font-family: var(--font-display);
+}
+
+.card:hover .cardTitle { color: var(--blue-400); }
+
+.cardDesc {
+  font-size: 0.875rem;
+  color: var(--gray-300);
+  line-height: 1.75;
+}
+
+.cardFooter {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.tag {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--blue-400);
+  background: rgba(77,159,255,0.1);
+  border-radius: var(--radius-sm);
+  padding: 2px 8px;
+}
+
+.year {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--gray-500);
+  flex-shrink: 0;
+}
